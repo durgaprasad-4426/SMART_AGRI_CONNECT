@@ -62,19 +62,45 @@ class _MyBasketState extends State<MyBasket> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Colors.white,
-        title: Text(
-          "My Basket",
-          style: TextStyle(color: Colors.black, fontWeight: FontWeight.bold),
+        leading: ClipRRect(
+          borderRadius: BorderRadius.circular(12),
+          child: Image.asset(
+            'assets/Logo_br.png',
+            width: 100,
+            height: 100,
+            fit: BoxFit.fill,
+          ),
         ),
-
+        title: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              "Smart AgriConnect",
+              style: TextStyle(
+                color: Colors.black,
+                fontWeight: FontWeight.bold,
+              ),
+            ),
+            Text(
+              'Connenting Framers Directly',
+              style: TextStyle(color: Colors.black45, fontSize: 14),
+            ),
+          ],
+        ),
         actions: [
-          Icon(Icons.search, size: 28),
+          Icon(Icons.notifications_outlined, size: 28),
           SizedBox(width: 16),
-          Icon(Icons.shopping_cart_outlined),
+          Container(
+            width: 12,
+            height: 12,
+            decoration: BoxDecoration(
+              color: Colors.orange[600],
+              shape: BoxShape.circle,
+            ),
+          ),
           SizedBox(width: 16),
         ],
       ),
-
       body: Padding(
         padding: const EdgeInsets.all(16.0),
         child: Container(
@@ -88,22 +114,19 @@ class _MyBasketState extends State<MyBasket> {
             child: Padding(
               padding: const EdgeInsets.all(16.0),
               child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                spacing: 20,
                 children: [
+                  Text(
+                    "My Basket",
+                    style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
+                  ),
                   Row(
                     children: [
                       SizedBox(
                         width: 200,
                         height: 50,
                         child: TextFormField(
-                          // onTap: () {
-                          //   Navigator.push(
-                          //     context,
-                          //     MaterialPageRoute(
-                          //       builder:
-                          //           (context) => OrderDetailsPage(),
-                          //     ),
-                          //   );
-                          // },
                           controller: _cntrl,
                           decoration: InputDecoration(
                             hintText: "Search your order here",
@@ -134,7 +157,6 @@ class _MyBasketState extends State<MyBasket> {
                       ),
                     ],
                   ),
-                  const SizedBox(height: 16),
                   ListView.builder(
                     physics: NeverScrollableScrollPhysics(),
                     shrinkWrap: true,
@@ -144,7 +166,6 @@ class _MyBasketState extends State<MyBasket> {
                           orders[index]; // Define order inside builder
 
                       return Container(
-                        
                         margin: const EdgeInsets.only(bottom: 12),
                         decoration: BoxDecoration(
                           color: Color.fromARGB(255, 133, 234, 137),

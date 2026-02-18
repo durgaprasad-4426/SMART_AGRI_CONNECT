@@ -242,7 +242,7 @@ class _RegistrationPageState extends State<RegistrationPage> {
           padding: const EdgeInsets.symmetric(vertical: 16),
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
         ),
-        child: Text(text, style: const TextStyle(fontSize: 16)),
+        child: Text(text, style: const TextStyle(fontSize: 16, color: Colors.black)),
       ),
     );
   }

@@ -93,7 +93,7 @@ class _AvailableCrpsState extends State<AvailableCrps> {
                       hintText: 'Search Products...',
                       prefixIcon: Icon(Icons.search_outlined),
                       border: OutlineInputBorder(
-                        borderRadius: BorderRadius.circular(40),
+                        borderRadius: BorderRadius.circular(16),
                         borderSide: BorderSide(width: 1),
                       ),
                       focusedBorder: OutlineInputBorder(

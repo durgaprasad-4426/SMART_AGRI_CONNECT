@@ -90,7 +90,7 @@ class _BuyerState extends State<Buyer_home> {
                         filled: true,
                         prefixIcon: Icon(Icons.search_rounded),
                         border: OutlineInputBorder(
-                          borderRadius: BorderRadius.circular(30),
+                          borderRadius: BorderRadius.circular(16),
                           borderSide: BorderSide.none, // Removes default border
                         ),
                       ),
@@ -146,8 +146,8 @@ class _BuyerState extends State<Buyer_home> {
                       mainAxisAlignment: MainAxisAlignment.spaceAround,
                       children: [
                         Season_container('assets/brinjal.jpeg','₹15 Rps','Organic','Brinjal'),
-                        Season_container('assets/correct.jpg','₹41 Rps','Organic','Carrot'),
-                        Season_container('assets/patato.jpg','₹20 Rps','Organic','Potato'),
+                        Season_container('assets/carrot_mybasket.png','₹41 Rps','Organic','Carrot'),
+                        Season_container('assets/potatoes.png','₹20 Rps','Organic','Potato'),
                       ],
                     ),
                   ),
@@ -164,8 +164,8 @@ class _BuyerState extends State<Buyer_home> {
                       mainAxisAlignment: MainAxisAlignment.spaceAround,
                       children: [
                         Season_container('assets/brinjal.jpeg','₹15 Rps','Organic','Brinjal'),
-                        Season_container('assets/correct.jpg','₹41 Rps','Organic','Carrot'),
-                        Season_container('assets/patato.jpg','₹20 Rps','Organic','Potato'),
+                        Season_container('assets/carrot_mybasket.png','₹41 Rps','Organic','Carrot'),
+                        Season_container('assets/potatoes.png','₹20 Rps','Organic','Potato'),
                       ],
                     ),
                   )
